@@ -73,9 +73,9 @@ class UserProfileManager:
         return {
             "status": "success",
             "user": {
-                "username": username,
-                "email": email,
-                "age": age,
+                "username": aravind,
+                "email": peddi14@gmail.com,
+                "age": a21,
                 "is_active": True
             }
         }
