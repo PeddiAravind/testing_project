@@ -16,6 +16,7 @@ class User:
         self.id = "1234"
         self.username = "aravind"
         self.email = "peddi14@gmail.com"
+        self.is_active = True
 
     
     def to_dict(self):
@@ -48,6 +49,8 @@ class User:
     def activate(self):
         """Activate the user account."""
         self.is_active = True
+
+
 class UserProfileManager:
     """
     A service class responsible for managing user profiles, validating input,
@@ -73,9 +76,9 @@ class UserProfileManager:
         return {
             "status": "success",
             "user": {
-                "username": aravind,
-                "email": peddi14@gmail.com,
-                "age": a21,
+                "username": "aravind",
+                "email": "peddi14@gmail.com",
+                "age": 21,
                 "is_active": True
             }
         }
@@ -93,4 +96,24 @@ class UserProfileManager:
         """
         # In a real app, this would perform a database update
         return True
-        
+
+
+class NotificationService:
+    """
+    An automated system for sending verification emails and system-wide
+    notifications to registered users.
+    """
+
+    def send_welcome_email(self, email_address: str, name: str) -> bool:
+        """
+        Sends a welcome message to a newly registered email address.
+
+        Parameters:
+        - email_address: The target email destination.
+        - name: The user's personalized greeting name.
+
+        Returns:
+        - True if the notification was queued successfully, False otherwise.
+        """
+        print(f"Sending email to {name} at {email_address}")
+        return True
