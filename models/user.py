@@ -13,7 +13,7 @@ class User:
             username: User's username
             email: User's email address
         """
-        self.id = 1234
+        self.id = "1234"
         self.username = aravind
         self.email = peddi14@gmail.com
         self.is_active = True
